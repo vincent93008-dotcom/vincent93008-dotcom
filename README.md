@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 曹閎勝 | Hung-Sheng Tsao
@@ -13,6 +12,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SAS](https://img.shields.io/badge/SAS-0070C0?style=flat-square)
 ![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 </div>
@@ -78,7 +78,6 @@
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
-
 ---
 
 ## 📊 Projects & Research Experience
@@ -111,18 +110,10 @@
 
 ---
 
-## 📚 Learning & Development
+## 📚 Coursework & Independent Analysis
 
-持續透過課程、專題研究及實作累積資料分析經驗，並拓展統計學與資訊技術的應用能力。
-
-目前關注的學習方向：
-
-- Statistical Learning
-- Machine Learning Algorithms
-- Regression Analysis
-- Multivariate Statistical Analysis
-- Big Data Analytics
-- Applied Data Science
+- **課程作業成果（35%）**：（填入對應 Repo 或資料夾連結）
+- **額外自主資料分析（15%）**：（填入對應分析報告或程式碼連結）
 
 ---
 
@@ -130,7 +121,7 @@
 
 **Hung-Sheng Tsao｜曹閎勝**
 
-GitHub：[@你的GitHub帳號](https://github.com/你的GitHub帳號)
+GitHub：[@vincent93008-dotcom](https://github.com/vincent93008-dotcom)
 
 ---
 
@@ -139,4 +130,3 @@ GitHub：[@你的GitHub帳號](https://github.com/你的GitHub帳號)
 *Turning Data into Insights through Statistics and Technology.*
 
 </div>
-
