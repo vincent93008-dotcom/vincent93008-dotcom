@@ -12,7 +12,13 @@
 - 💻：程式語言與資料處理：R、Java、Python
 - 📊：統計與分析軟體：SAS、SPSS、Excel
 - 📱：視覺化軟體：Tableau
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS_9.4-0070C0?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
+</div>
 ### 專題研究
 - 🐘：護理系學生參與實習之性別差異分析（2026.03–2026.06）
 <details>
