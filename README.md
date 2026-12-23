@@ -80,15 +80,6 @@
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
-### Core Competencies
-
-- Statistical Analysis
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Principal Component Analysis (PCA)
-- Cluster Analysis
-- Data Visualization
-- Machine Learning
 
 ---
 
@@ -100,26 +91,11 @@
 
 `2026.03 – 2026.06`
 
-以護理系學生實習資料為研究對象，探討不同性別在短期、中期及長期實習參與結構上的差異。
-
-**Methods & Tools**
-
-- R：統計分析與資料視覺化
-- ANOVA / RCBD
-- PCA & K-means Clustering
-- Python：資料處理與 Scikit-learn
-
-**Project Highlights**
-
-- 整理與分析護理系學生實習相關資料。
-- 探討不同實習期間的性別結構差異。
-- 運用統計方法進行資料分析，並將研究成果整理為專題海報。
-
-**Project Poster**
-
-![Nursing Practicum Research](護理系學生參與實習之性別差異分析.png)
-
----
+<details>
+<summary>📂 查看專題海報</summary>
+<br>
+<img src="護理系學生參與實習之性別差異分析.png" alt="護理系學生參與實習之性別差異分析海報" width="100%">
+</details>
 
 ### 2. National Defense Support Decision-making System: A Case Study of the Greater Taipei-Keelung-Taoyuan Region
 
@@ -129,26 +105,11 @@
 
 以基隆、臺北、新北及桃園地區為研究範圍，整合多維度開放資料，透過統計分析與分群方法建立區域特徵分析架構，並結合推薦介面呈現分析結果。
 
-**Methods & Tools**
-
-- R：主要統計分析與資料處理
-- Python：輔助資料分析
-- Principal Component Analysis (PCA)
-- K-means Clustering
-- Android Application Development
-
-**Project Highlights**
-
-- 整合 38 項開放資料變數。
-- 運用主成分分析（PCA）進行資料降維。
-- 依據 Kaiser 準則保留 7 個主成分。
-- 透過 K-means 將研究區域劃分為 3 個群集。
-- 建置涵蓋 61 個行政區的 Android 推薦介面。
-- 擔任 7 人團隊組長，負責專案規劃、程式運作與資料分析。
-
-**Project Poster**
-
-![National Defense Support Decision System](S__5136406.jpg)
+<details>
+<summary>📂 查看專題海報</summary>
+<br>
+<img src="S__5136406.jpg" alt="國民防衛支援決策系統-以基北北桃區域為例" width="100%">
+</details>
 
 ---
 
