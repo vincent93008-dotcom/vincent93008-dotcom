@@ -3,8 +3,6 @@
 
 # 曹閎勝 | Hung-Sheng Tsao
 
-### Statistics & Information Science ｜ Data Analytics ｜ Machine Learning
-
 **天主教輔仁大學 Fu Jen Catholic University**
 
 統計資訊學系 Department of Statistics and Information Science  
