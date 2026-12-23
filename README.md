@@ -3,7 +3,6 @@
 # 曹閎勝 Hung-Sheng Tsao
 **天主教輔仁大學 統計資訊學系｜教育大數據微學程**
 
-*班排前 5.88%・4 次書卷獎・iPAS AI 應用規劃師初級*
 
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
