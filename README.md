@@ -40,7 +40,7 @@
 ## 🎓 Education
 
 ### Fu Jen Catholic University｜天主教輔仁大學
--2023-2027
+- 2023-2027
 
 - Department of Statistics and Information Science｜統計資訊學系
 - Education Big Data Microprogram｜教育大數據微學程（修讀中）
