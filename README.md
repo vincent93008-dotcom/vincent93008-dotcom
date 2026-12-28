@@ -25,16 +25,6 @@
 
 學習過程中，我逐漸建立對統計分析、資料探勘、機器學習及資料視覺化的興趣，並透過課程專題與團隊合作，將統計方法應用於實際資料分析問題。
 
-我重視從資料整理、統計建模到結果解釋的完整分析流程，期望持續提升資料分析與問題解決能力。
-
-### Research Interests
-
-- Statistical Analysis & Modeling
-- Machine Learning & Data Mining
-- Data Visualization
-- Applied Statistics
-- Data-driven Decision Making
-
 ---
 
 ## 🎓 Education
